@@ -1,0 +1,1553 @@
+{
+  "total_images": 172,
+  "descriptions": [
+    {
+      "file": "page_100_img_96.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0725,
+        "edge_density": 0.1011,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_101_img_99.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1202,
+        "edge_density": 0.1384,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_102_img_100.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1103,
+        "edge_density": 0.1354,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_104_img_101.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0729,
+        "edge_density": 0.0998,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_105_img_102.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1283,
+        "edge_density": 0.149,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_105_img_103.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0658,
+        "edge_density": 0.0812,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_105_img_104.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1432,
+        "edge_density": 0.1798,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_107_img_107.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0658,
+        "edge_density": 0.0803,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_10_img_10.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0974,
+        "edge_density": 0.1166,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_110_img_112.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1408,
+        "edge_density": 0.178,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_118_img_125.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1049,
+        "edge_density": 0.1247,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_122_img_128.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0533,
+        "edge_density": 0.0607,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_127_img_132.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1529,
+        "edge_density": 0.1783,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_128_img_133.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1301,
+        "edge_density": 0.1508,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_128_img_134.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1304,
+        "edge_density": 0.1138,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_129_img_135.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.106,
+        "edge_density": 0.1241,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_12_img_13.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1762,
+        "edge_density": 0.2078,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_130_img_138.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0721,
+        "edge_density": 0.0858,
+        "n_contours": 2
+      }
+    },
+    {
+      "file": "page_130_img_139.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1398,
+        "edge_density": 0.1611,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_131_img_140.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1282,
+        "edge_density": 0.1306,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_132_img_142.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1346,
+        "edge_density": 0.1651,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_134_img_144.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0614,
+        "edge_density": 0.0723,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_135_img_146.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0964,
+        "edge_density": 0.0662,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_135_img_147.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1177,
+        "edge_density": 0.1299,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_137_img_149.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0757,
+        "edge_density": 0.0883,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_145_img_157.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0869,
+        "edge_density": 0.1014,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_146_img_159.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0861,
+        "edge_density": 0.0972,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_147_img_160.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1019,
+        "edge_density": 0.1209,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_148_img_161.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1012,
+        "edge_density": 0.1207,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_148_img_162.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0965,
+        "edge_density": 0.0948,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_149_img_164.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0805,
+        "edge_density": 0.0928,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_150_img_165.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0763,
+        "edge_density": 0.0935,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_151_img_167.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0469,
+        "edge_density": 0.0556,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_153_img_170.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0467,
+        "edge_density": 0.051,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_153_img_171.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1551,
+        "edge_density": 0.2257,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_154_img_172.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0485,
+        "edge_density": 0.0532,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_154_img_173.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0484,
+        "edge_density": 0.0533,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_156_img_174.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0408,
+        "edge_density": 0.0472,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_157_img_175.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0889,
+        "edge_density": 0.1025,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_158_img_176.png",
+      "ocr_description": "large table/chart structure; visual chart",
+      "features": {
+        "foreground_ratio": 0.0395,
+        "edge_density": 0.0411,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_160_img_178.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0644,
+        "edge_density": 0.0796,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_161_img_179.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0535,
+        "edge_density": 0.0701,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_163_img_184.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0837,
+        "edge_density": 0.1012,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_164_img_185.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0657,
+        "edge_density": 0.0716,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_164_img_186.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0685,
+        "edge_density": 0.0792,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_166_img_188.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0731,
+        "edge_density": 0.0898,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_16_img_14.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0523,
+        "edge_density": 0.0618,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_170_img_193.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.068,
+        "edge_density": 0.062,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_171_img_194.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.095,
+        "edge_density": 0.0993,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_172_img_196.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0664,
+        "edge_density": 0.0799,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_174_img_200.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0576,
+        "edge_density": 0.0677,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_174_img_201.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0971,
+        "edge_density": 0.1164,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_176_img_204.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.072,
+        "edge_density": 0.089,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_178_img_208.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0733,
+        "edge_density": 0.0881,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_179_img_210.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0976,
+        "edge_density": 0.1178,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_17_img_15.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0525,
+        "edge_density": 0.0621,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_180_img_212.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1244,
+        "edge_density": 0.152,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_200_img_245.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0472,
+        "edge_density": 0.0607,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_22_img_18.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1084,
+        "edge_density": 0.1183,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_22_img_19.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1687,
+        "edge_density": 0.2008,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_22_img_20.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1671,
+        "edge_density": 0.2033,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_24_img_21.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0694,
+        "edge_density": 0.0861,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_271_img_352.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0662,
+        "edge_density": 0.0788,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_271_img_353.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0645,
+        "edge_density": 0.0773,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_272_img_354.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0786,
+        "edge_density": 0.0864,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_272_img_356.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1043,
+        "edge_density": 0.1363,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_273_img_359.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.106,
+        "edge_density": 0.1323,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_275_img_363.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1006,
+        "edge_density": 0.1182,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_278_img_367.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0697,
+        "edge_density": 0.0851,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_279_img_368.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0701,
+        "edge_density": 0.0852,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_280_img_371.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1056,
+        "edge_density": 0.1211,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_280_img_372.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1155,
+        "edge_density": 0.127,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_281_img_373.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1379,
+        "edge_density": 0.1668,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_281_img_374.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1244,
+        "edge_density": 0.1631,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_282_img_376.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1233,
+        "edge_density": 0.1393,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_284_img_380.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0758,
+        "edge_density": 0.088,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_285_img_383.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0872,
+        "edge_density": 0.1022,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_288_img_389.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1065,
+        "edge_density": 0.1298,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_289_img_391.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1177,
+        "edge_density": 0.1307,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_295_img_404.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.13,
+        "edge_density": 0.1611,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_297_img_409.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1226,
+        "edge_density": 0.146,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_299_img_411.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1692,
+        "edge_density": 0.199,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_299_img_412.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0749,
+        "edge_density": 0.0944,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_29_img_27.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1034,
+        "edge_density": 0.1181,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_300_img_414.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1282,
+        "edge_density": 0.1433,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_301_img_416.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1271,
+        "edge_density": 0.1561,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_301_img_417.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1244,
+        "edge_density": 0.1607,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_302_img_418.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1307,
+        "edge_density": 0.1492,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_306_img_427.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1222,
+        "edge_density": 0.1452,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_30_img_28.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1158,
+        "edge_density": 0.1378,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_348_img_510.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0803,
+        "edge_density": 0.0898,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_348_img_512.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1049,
+        "edge_density": 0.1213,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_349_img_513.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0427,
+        "edge_density": 0.048,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_350_img_514.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0412,
+        "edge_density": 0.0487,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_350_img_515.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1399,
+        "edge_density": 0.1606,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_351_img_516.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.084,
+        "edge_density": 0.0979,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_352_img_518.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0977,
+        "edge_density": 0.1088,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_353_img_521.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0806,
+        "edge_density": 0.0904,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_356_img_527.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1019,
+        "edge_density": 0.1153,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_357_img_528.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0688,
+        "edge_density": 0.0849,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_357_img_529.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.084,
+        "edge_density": 0.0985,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_364_img_544.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0714,
+        "edge_density": 0.0834,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_365_img_546.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0699,
+        "edge_density": 0.085,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_366_img_547.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0897,
+        "edge_density": 0.1035,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_367_img_550.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0847,
+        "edge_density": 0.1,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_367_img_551.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1018,
+        "edge_density": 0.123,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_369_img_554.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0872,
+        "edge_density": 0.1029,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_369_img_555.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1016,
+        "edge_density": 0.1152,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_378_img_574.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0996,
+        "edge_density": 0.1216,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_379_img_576.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0833,
+        "edge_density": 0.1046,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_37_img_37.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0787,
+        "edge_density": 0.1136,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_381_img_581.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0919,
+        "edge_density": 0.101,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_384_img_588.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0871,
+        "edge_density": 0.1034,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_386_img_590.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0848,
+        "edge_density": 0.1011,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_392_img_597.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0884,
+        "edge_density": 0.1044,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_392_img_599.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1093,
+        "edge_density": 0.1233,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_395_img_602.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0872,
+        "edge_density": 0.1053,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_397_img_607.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0824,
+        "edge_density": 0.096,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_398_img_609.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1188,
+        "edge_density": 0.1383,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_399_img_610.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1204,
+        "edge_density": 0.1371,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_399_img_611.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0692,
+        "edge_density": 0.071,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_400_img_612.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0817,
+        "edge_density": 0.0999,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_401_img_614.png",
+      "ocr_description": "prominent text; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.1357,
+        "edge_density": 0.0905,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_402_img_616.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0903,
+        "edge_density": 0.1008,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_402_img_618.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0893,
+        "edge_density": 0.1103,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_403_img_619.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0872,
+        "edge_density": 0.1096,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_404_img_622.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0787,
+        "edge_density": 0.0973,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_404_img_623.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1077,
+        "edge_density": 0.1226,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_405_img_624.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1634,
+        "edge_density": 0.1863,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_405_img_626.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1042,
+        "edge_density": 0.1242,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_407_img_631.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0808,
+        "edge_density": 0.1006,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_412_img_641.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0934,
+        "edge_density": 0.0895,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_413_img_643.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1661,
+        "edge_density": 0.1915,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_414_img_646.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0916,
+        "edge_density": 0.1093,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_414_img_647.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0936,
+        "edge_density": 0.1086,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_416_img_650.png",
+      "ocr_description": "prominent text; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.1056,
+        "edge_density": 0.0731,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_416_img_651.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0971,
+        "edge_density": 0.1162,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_417_img_652.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.071,
+        "edge_density": 0.083,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_418_img_653.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1392,
+        "edge_density": 0.1146,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_420_img_660.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0932,
+        "edge_density": 0.1024,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_421_img_661.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0965,
+        "edge_density": 0.1174,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_423_img_665.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0617,
+        "edge_density": 0.0721,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_423_img_666.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0843,
+        "edge_density": 0.1041,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_424_img_667.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0845,
+        "edge_density": 0.1036,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_424_img_668.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0507,
+        "edge_density": 0.0632,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_425_img_669.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1417,
+        "edge_density": 0.1743,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_425_img_670.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.059,
+        "edge_density": 0.0594,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_426_img_673.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0729,
+        "edge_density": 0.0843,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_427_img_674.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0716,
+        "edge_density": 0.0842,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_428_img_676.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1479,
+        "edge_density": 0.182,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_429_img_677.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1494,
+        "edge_density": 0.1824,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_429_img_678.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0922,
+        "edge_density": 0.0883,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_430_img_679.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1077,
+        "edge_density": 0.1171,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_435_img_689.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1215,
+        "edge_density": 0.1367,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_436_img_690.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0591,
+        "edge_density": 0.0699,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_437_img_694.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1095,
+        "edge_density": 0.1195,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_438_img_695.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.114,
+        "edge_density": 0.1238,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_439_img_696.png",
+      "ocr_description": "large table/chart structure; visual chart",
+      "features": {
+        "foreground_ratio": 0.0248,
+        "edge_density": 0.0675,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_440_img_697.png",
+      "ocr_description": "prominent text; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.1759,
+        "edge_density": 0.0663,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_440_img_698.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0863,
+        "edge_density": 0.1021,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_441_img_699.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.088,
+        "edge_density": 0.1013,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_441_img_700.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0554,
+        "edge_density": 0.0672,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_442_img_701.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.163,
+        "edge_density": 0.1903,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_445_img_705.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.093,
+        "edge_density": 0.0754,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_5_img_4.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1371,
+        "edge_density": 0.2299,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_62_img_60.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0765,
+        "edge_density": 0.1143,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_65_img_62.png",
+      "ocr_description": "embedded mathematical notation; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.0889,
+        "edge_density": 0.1029,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_75_img_69.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0616,
+        "edge_density": 0.0586,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_76_img_70.png",
+      "ocr_description": "large table/chart structure; visual chart",
+      "features": {
+        "foreground_ratio": 0.0375,
+        "edge_density": 0.0459,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_77_img_71.png",
+      "ocr_description": "large table/chart structure; visual chart",
+      "features": {
+        "foreground_ratio": 0.0378,
+        "edge_density": 0.0457,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_90_img_88.png",
+      "ocr_description": "prominent text; graph/diagram lines; simple structure",
+      "features": {
+        "foreground_ratio": 0.1413,
+        "edge_density": 0.1787,
+        "n_contours": 1
+      }
+    },
+    {
+      "file": "page_91_img_89.png",
+      "ocr_description": "embedded mathematical notation; subtle graphical elements; simple structure",
+      "features": {
+        "foreground_ratio": 0.0734,
+        "edge_density": 0.0597,
+        "n_contours": 1
+      }
+    }
+  ]
+}

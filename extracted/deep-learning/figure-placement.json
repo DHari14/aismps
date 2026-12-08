@@ -1,0 +1,1742 @@
+[
+  {
+    "image": 1,
+    "part": 1,
+    "page": 100,
+    "question": 29,
+    "topic": "Attention & Transformers",
+    "question_line": 4218,
+    "match": "page-order",
+    "score": 0.045,
+    "placed": true
+  },
+  {
+    "image": 2,
+    "part": 1,
+    "page": 101,
+    "question": 31,
+    "topic": "Attention & Transformers",
+    "question_line": 4242,
+    "match": "text",
+    "score": 0.333,
+    "placed": true
+  },
+  {
+    "image": 3,
+    "part": 1,
+    "page": 102,
+    "question": 38,
+    "topic": "Attention & Transformers",
+    "question_line": 4329,
+    "match": "text",
+    "score": 0.23,
+    "placed": true
+  },
+  {
+    "image": 6,
+    "part": 1,
+    "page": 105,
+    "question": 45,
+    "topic": "Attention & Transformers",
+    "question_line": 4413,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 7,
+    "part": 1,
+    "page": 105,
+    "question": 46,
+    "topic": "Attention & Transformers",
+    "question_line": 4429,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 9,
+    "part": 1,
+    "page": 10,
+    "question": 18,
+    "topic": "Perceptrons, MLPs & Activation Functions",
+    "question_line": 318,
+    "match": "page-order",
+    "score": 0.045,
+    "placed": true
+  },
+  {
+    "image": 11,
+    "part": 1,
+    "page": 118,
+    "question": 84,
+    "topic": "Attention & Transformers",
+    "question_line": 4925,
+    "match": "page-order",
+    "score": 0.174,
+    "placed": true
+  },
+  {
+    "image": 12,
+    "part": 1,
+    "page": 122,
+    "question": 94,
+    "topic": "Attention & Transformers",
+    "question_line": 5109,
+    "match": "text",
+    "score": 0.206,
+    "placed": true
+  },
+  {
+    "image": 13,
+    "part": 1,
+    "page": 127,
+    "question": 112,
+    "topic": "Attention & Transformers",
+    "question_line": 5366,
+    "match": "page-order",
+    "score": 0.06,
+    "placed": true
+  },
+  {
+    "image": 14,
+    "part": 1,
+    "page": 128,
+    "question": 115,
+    "topic": "Attention & Transformers",
+    "question_line": 5412,
+    "match": "page-order",
+    "score": 0.106,
+    "placed": true
+  },
+  {
+    "image": 15,
+    "part": 1,
+    "page": 128,
+    "question": 116,
+    "topic": "Attention & Transformers",
+    "question_line": 5429,
+    "match": "page-order",
+    "score": 0.101,
+    "placed": true
+  },
+  {
+    "image": 17,
+    "part": 1,
+    "page": 12,
+    "question": 22,
+    "topic": "Perceptrons, MLPs & Activation Functions",
+    "question_line": 380,
+    "match": "page-order",
+    "score": 0.128,
+    "placed": true
+  },
+  {
+    "image": 18,
+    "part": 1,
+    "page": 130,
+    "question": 119,
+    "topic": "Attention & Transformers",
+    "question_line": 5475,
+    "match": "text",
+    "score": 0.288,
+    "placed": true
+  },
+  {
+    "image": 19,
+    "part": 1,
+    "page": 130,
+    "question": 120,
+    "topic": "Attention & Transformers",
+    "question_line": 5487,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 22,
+    "part": 1,
+    "page": 134,
+    "question": 125,
+    "topic": "Attention & Transformers",
+    "question_line": 5562,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 23,
+    "part": 1,
+    "page": 135,
+    "question": 127,
+    "topic": "Attention & Transformers",
+    "question_line": 5590,
+    "match": "page-order",
+    "score": 0.068,
+    "placed": true
+  },
+  {
+    "image": 24,
+    "part": 1,
+    "page": 135,
+    "question": 127,
+    "topic": "Attention & Transformers",
+    "question_line": 5590,
+    "match": "text",
+    "score": 0.237,
+    "placed": true
+  },
+  {
+    "image": 25,
+    "part": 1,
+    "page": 137,
+    "question": 129,
+    "topic": "Attention & Transformers",
+    "question_line": 5619,
+    "match": "page-order",
+    "score": 0.142,
+    "placed": true
+  },
+  {
+    "image": 26,
+    "part": 1,
+    "page": 145,
+    "question": 8,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 5809,
+    "match": "page-order",
+    "score": 0.186,
+    "placed": true
+  },
+  {
+    "image": 27,
+    "part": 1,
+    "page": 146,
+    "question": 5,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 5875,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 28,
+    "part": 1,
+    "page": 147,
+    "question": 8,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 5906,
+    "match": "page-order",
+    "score": 0.19,
+    "placed": true
+  },
+  {
+    "image": 30,
+    "part": 1,
+    "page": 148,
+    "question": 11,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 5940,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 31,
+    "part": 1,
+    "page": 149,
+    "question": 13,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 5966,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 33,
+    "part": 1,
+    "page": 151,
+    "question": 19,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6028,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 34,
+    "part": 1,
+    "page": 153,
+    "question": 23,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6084,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 35,
+    "part": 1,
+    "page": 153,
+    "question": 24,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6104,
+    "match": "page-order",
+    "score": 0.053,
+    "placed": true
+  },
+  {
+    "image": 36,
+    "part": 1,
+    "page": 154,
+    "question": 26,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6125,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 38,
+    "part": 1,
+    "page": 156,
+    "question": 33,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6228,
+    "match": "page-order",
+    "score": 0.068,
+    "placed": true
+  },
+  {
+    "image": 39,
+    "part": 1,
+    "page": 157,
+    "question": 36,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6270,
+    "match": "page-order",
+    "score": 0.148,
+    "placed": true
+  },
+  {
+    "image": 40,
+    "part": 1,
+    "page": 158,
+    "question": 39,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6313,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 41,
+    "part": 1,
+    "page": 160,
+    "question": 45,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6408,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 42,
+    "part": 1,
+    "page": 161,
+    "question": 47,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6433,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 43,
+    "part": 1,
+    "page": 163,
+    "question": 49,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6459,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 44,
+    "part": 1,
+    "page": 164,
+    "question": 50,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6474,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 46,
+    "part": 1,
+    "page": 166,
+    "question": 53,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6512,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 47,
+    "part": 1,
+    "page": 16,
+    "question": 38,
+    "topic": "Perceptrons, MLPs & Activation Functions",
+    "question_line": 598,
+    "match": "page-order",
+    "score": 0.171,
+    "placed": true
+  },
+  {
+    "image": 48,
+    "part": 1,
+    "page": 170,
+    "question": 57,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6569,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 49,
+    "part": 1,
+    "page": 171,
+    "question": 59,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6605,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 50,
+    "part": 1,
+    "page": 172,
+    "question": 61,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6629,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 50,
+    "part": 2,
+    "page": 172,
+    "question": 62,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6644,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 51,
+    "part": 1,
+    "page": 174,
+    "question": 64,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6668,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 53,
+    "part": 1,
+    "page": 176,
+    "question": 70,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6734,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 55,
+    "part": 1,
+    "page": 179,
+    "question": 75,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6799,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 57,
+    "part": 1,
+    "page": 180,
+    "question": 76,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 6814,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 59,
+    "part": 1,
+    "page": 22,
+    "question": 61,
+    "topic": "Perceptrons, MLPs & Activation Functions",
+    "question_line": 922,
+    "match": "text",
+    "score": 0.256,
+    "placed": true
+  },
+  {
+    "image": 60,
+    "part": 1,
+    "page": 22,
+    "question": 61,
+    "topic": "Perceptrons, MLPs & Activation Functions",
+    "question_line": 922,
+    "match": "page-order",
+    "score": 0.198,
+    "placed": true
+  },
+  {
+    "image": 62,
+    "part": 1,
+    "page": 24,
+    "question": 3,
+    "topic": "Backpropagation & Gradient Descent",
+    "question_line": 964,
+    "match": "text",
+    "score": 0.441,
+    "placed": true
+  },
+  {
+    "image": 63,
+    "part": 1,
+    "page": 271,
+    "question": 218,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 8728,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 67,
+    "part": 1,
+    "page": 273,
+    "question": 222,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 8777,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 68,
+    "part": 1,
+    "page": 275,
+    "question": 228,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 8841,
+    "match": "page-order",
+    "score": 0.042,
+    "placed": true
+  },
+  {
+    "image": 69,
+    "part": 1,
+    "page": 278,
+    "question": 231,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 8882,
+    "match": "page-order",
+    "score": 0.062,
+    "placed": true
+  },
+  {
+    "image": 71,
+    "part": 1,
+    "page": 280,
+    "question": 236,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 8937,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 74,
+    "part": 1,
+    "page": 281,
+    "question": 237,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 8951,
+    "match": "page-order",
+    "score": 0.064,
+    "placed": true
+  },
+  {
+    "image": 75,
+    "part": 1,
+    "page": 282,
+    "question": 239,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 8972,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 77,
+    "part": 1,
+    "page": 285,
+    "question": 246,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 9058,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 82,
+    "part": 1,
+    "page": 299,
+    "question": 287,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 9529,
+    "match": "page-order",
+    "score": 0.053,
+    "placed": true
+  },
+  {
+    "image": 90,
+    "part": 1,
+    "page": 30,
+    "question": 18,
+    "topic": "Backpropagation & Gradient Descent",
+    "question_line": 1195,
+    "match": "page-order",
+    "score": 0.128,
+    "placed": true
+  },
+  {
+    "image": 91,
+    "part": 1,
+    "page": 348,
+    "question": 438,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11248,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 92,
+    "part": 1,
+    "page": 348,
+    "question": 439,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11261,
+    "match": "page-order",
+    "score": 0.009,
+    "placed": true
+  },
+  {
+    "image": 93,
+    "part": 1,
+    "page": 349,
+    "question": 441,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11282,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 95,
+    "part": 1,
+    "page": 350,
+    "question": 444,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11312,
+    "match": "page-order",
+    "score": 0.047,
+    "placed": true
+  },
+  {
+    "image": 96,
+    "part": 1,
+    "page": 351,
+    "question": 447,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11348,
+    "match": "page-order",
+    "score": 0.125,
+    "placed": true
+  },
+  {
+    "image": 102,
+    "part": 1,
+    "page": 364,
+    "question": 484,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11787,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 104,
+    "part": 1,
+    "page": 366,
+    "question": 489,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11850,
+    "match": "text",
+    "score": 0.349,
+    "placed": true
+  },
+  {
+    "image": 105,
+    "part": 1,
+    "page": 367,
+    "question": 492,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11887,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 105,
+    "part": 2,
+    "page": 367,
+    "question": 493,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11902,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 106,
+    "part": 1,
+    "page": 367,
+    "question": 493,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11902,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 107,
+    "part": 1,
+    "page": 369,
+    "question": 497,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11944,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 108,
+    "part": 1,
+    "page": 369,
+    "question": 498,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 11957,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 111,
+    "part": 1,
+    "page": 37,
+    "question": 35,
+    "topic": "Backpropagation & Gradient Descent",
+    "question_line": 1532,
+    "match": "page-order",
+    "score": 0.08,
+    "placed": true
+  },
+  {
+    "image": 114,
+    "part": 1,
+    "page": 386,
+    "question": 545,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 12530,
+    "match": "page-order",
+    "score": 0.095,
+    "placed": true
+  },
+  {
+    "image": 115,
+    "part": 1,
+    "page": 392,
+    "question": 567,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 12797,
+    "match": "page-order",
+    "score": 0.095,
+    "placed": true
+  },
+  {
+    "image": 116,
+    "part": 1,
+    "page": 392,
+    "question": 569,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 12821,
+    "match": "text",
+    "score": 0.306,
+    "placed": true
+  },
+  {
+    "image": 118,
+    "part": 1,
+    "page": 397,
+    "question": 581,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 12978,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 119,
+    "part": 1,
+    "page": 398,
+    "question": 585,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13027,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 119,
+    "part": 2,
+    "page": 398,
+    "question": 586,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13042,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 121,
+    "part": 1,
+    "page": 399,
+    "question": 587,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13054,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 122,
+    "part": 1,
+    "page": 400,
+    "question": 589,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13077,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 123,
+    "part": 1,
+    "page": 401,
+    "question": 591,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13097,
+    "match": "page-order",
+    "score": 0.11,
+    "placed": true
+  },
+  {
+    "image": 124,
+    "part": 1,
+    "page": 402,
+    "question": 595,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13144,
+    "match": "text",
+    "score": 0.365,
+    "placed": true
+  },
+  {
+    "image": 125,
+    "part": 1,
+    "page": 402,
+    "question": 596,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13159,
+    "match": "page-order",
+    "score": 0.196,
+    "placed": true
+  },
+  {
+    "image": 132,
+    "part": 1,
+    "page": 412,
+    "question": 615,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13397,
+    "match": "page-order",
+    "score": 0.022,
+    "placed": true
+  },
+  {
+    "image": 132,
+    "part": 2,
+    "page": 412,
+    "question": 616,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13414,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 136,
+    "part": 1,
+    "page": 416,
+    "question": 623,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13503,
+    "match": "page-order",
+    "score": 0.138,
+    "placed": true
+  },
+  {
+    "image": 143,
+    "part": 1,
+    "page": 423,
+    "question": 639,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13711,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 143,
+    "part": 2,
+    "page": 423,
+    "question": 640,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13727,
+    "match": "page-order",
+    "score": 0.026,
+    "placed": true
+  },
+  {
+    "image": 147,
+    "part": 1,
+    "page": 425,
+    "question": 644,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13772,
+    "match": "page-order",
+    "score": 0.113,
+    "placed": true
+  },
+  {
+    "image": 147,
+    "part": 2,
+    "page": 425,
+    "question": 645,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13787,
+    "match": "page-order",
+    "score": 0.057,
+    "placed": true
+  },
+  {
+    "image": 148,
+    "part": 1,
+    "page": 426,
+    "question": 646,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13797,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 148,
+    "part": 2,
+    "page": 426,
+    "question": 647,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13812,
+    "match": "page-order",
+    "score": 0.067,
+    "placed": true
+  },
+  {
+    "image": 150,
+    "part": 1,
+    "page": 428,
+    "question": 651,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13860,
+    "match": "text",
+    "score": 0.36,
+    "placed": true
+  },
+  {
+    "image": 152,
+    "part": 1,
+    "page": 429,
+    "question": 652,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13872,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 153,
+    "part": 1,
+    "page": 430,
+    "question": 654,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 13892,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 158,
+    "part": 1,
+    "page": 439,
+    "question": 673,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 14135,
+    "match": "page-order",
+    "score": 0.064,
+    "placed": true
+  },
+  {
+    "image": 159,
+    "part": 1,
+    "page": 440,
+    "question": 673,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 14135,
+    "match": "page-order",
+    "score": 0.0,
+    "placed": true
+  },
+  {
+    "image": 160,
+    "part": 1,
+    "page": 440,
+    "question": 674,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 14170,
+    "match": "page-order",
+    "score": 0.073,
+    "placed": true
+  },
+  {
+    "image": 160,
+    "part": 2,
+    "page": 440,
+    "question": 675,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 14182,
+    "match": "page-order",
+    "score": 0.028,
+    "placed": true
+  },
+  {
+    "image": 164,
+    "part": 1,
+    "page": 445,
+    "question": 682,
+    "topic": "Initialization, Hyperparameters & Evaluation",
+    "question_line": 14275,
+    "match": "page-order",
+    "score": 0.097,
+    "placed": true
+  },
+  {
+    "image": 168,
+    "part": 1,
+    "page": 75,
+    "question": 5,
+    "topic": "Recurrent Neural Networks (RNN, LSTM, GRU)",
+    "question_line": 3258,
+    "match": "text",
+    "score": 0.582,
+    "placed": true
+  },
+  {
+    "image": 169,
+    "part": 1,
+    "page": 76,
+    "question": 7,
+    "topic": "Recurrent Neural Networks (RNN, LSTM, GRU)",
+    "question_line": 3299,
+    "match": "page-order",
+    "score": 0.059,
+    "placed": true
+  },
+  {
+    "image": 4,
+    "page": 104,
+    "duplicate_of": 1,
+    "question": 29,
+    "question_line": 4218,
+    "placed": true
+  },
+  {
+    "image": 5,
+    "page": 105,
+    "duplicate_of": 2,
+    "question": 31,
+    "question_line": 4242,
+    "placed": true
+  },
+  {
+    "image": 8,
+    "page": 107,
+    "duplicate_of": 6,
+    "question": 45,
+    "question_line": 4413,
+    "placed": true
+  },
+  {
+    "image": 10,
+    "page": 110,
+    "duplicate_of": 7,
+    "question": 46,
+    "question_line": 4429,
+    "placed": true
+  },
+  {
+    "image": 16,
+    "page": 129,
+    "duplicate_of": 13,
+    "question": 112,
+    "question_line": 5366,
+    "placed": true
+  },
+  {
+    "image": 20,
+    "page": 131,
+    "duplicate_of": 14,
+    "question": 115,
+    "question_line": 5412,
+    "placed": true
+  },
+  {
+    "image": 21,
+    "page": 132,
+    "duplicate_of": 19,
+    "question": 120,
+    "question_line": 5487,
+    "placed": true
+  },
+  {
+    "image": 29,
+    "page": 148,
+    "duplicate_of": 28,
+    "question": 8,
+    "question_line": 5906,
+    "placed": true
+  },
+  {
+    "image": 32,
+    "page": 150,
+    "duplicate_of": 31,
+    "question": 13,
+    "question_line": 5966,
+    "placed": true
+  },
+  {
+    "image": 37,
+    "page": 154,
+    "duplicate_of": 36,
+    "question": 26,
+    "question_line": 6125,
+    "placed": true
+  },
+  {
+    "image": 45,
+    "page": 164,
+    "duplicate_of": 43,
+    "question": 49,
+    "question_line": 6459,
+    "placed": true
+  },
+  {
+    "image": 52,
+    "page": 174,
+    "duplicate_of": 9,
+    "question": 18,
+    "question_line": 318,
+    "placed": true
+  },
+  {
+    "image": 54,
+    "page": 178,
+    "duplicate_of": 46,
+    "question": 53,
+    "question_line": 6512,
+    "placed": true
+  },
+  {
+    "image": 56,
+    "page": 17,
+    "duplicate_of": 47,
+    "question": 38,
+    "question_line": 598,
+    "placed": true
+  },
+  {
+    "image": 58,
+    "page": 200,
+    "duplicate_of": 41,
+    "question": 45,
+    "question_line": 6408,
+    "placed": true
+  },
+  {
+    "image": 61,
+    "page": 22,
+    "duplicate_of": 60,
+    "question": 61,
+    "question_line": 922,
+    "placed": true
+  },
+  {
+    "image": 64,
+    "page": 271,
+    "duplicate_of": 63,
+    "question": 218,
+    "question_line": 8728,
+    "placed": true
+  },
+  {
+    "image": 65,
+    "page": 272,
+    "duplicate_of": 63,
+    "question": 218,
+    "question_line": 8728,
+    "placed": true
+  },
+  {
+    "image": 66,
+    "page": 272,
+    "duplicate_of": 3,
+    "question": 38,
+    "question_line": 4329,
+    "placed": true
+  },
+  {
+    "image": 70,
+    "page": 279,
+    "duplicate_of": 69,
+    "question": 231,
+    "question_line": 8882,
+    "placed": true
+  },
+  {
+    "image": 72,
+    "page": 280,
+    "duplicate_of": 71,
+    "question": 236,
+    "question_line": 8937,
+    "placed": true
+  },
+  {
+    "image": 73,
+    "page": 281,
+    "duplicate_of": 71,
+    "question": 236,
+    "question_line": 8937,
+    "placed": true
+  },
+  {
+    "image": 76,
+    "page": 284,
+    "duplicate_of": 2,
+    "question": 31,
+    "question_line": 4242,
+    "placed": true
+  },
+  {
+    "image": 78,
+    "page": 288,
+    "duplicate_of": 68,
+    "question": 228,
+    "question_line": 8841,
+    "placed": true
+  },
+  {
+    "image": 79,
+    "page": 289,
+    "duplicate_of": 68,
+    "question": 228,
+    "question_line": 8841,
+    "placed": true
+  },
+  {
+    "image": 80,
+    "page": 295,
+    "duplicate_of": 3,
+    "question": 38,
+    "question_line": 4329,
+    "placed": true
+  },
+  {
+    "image": 81,
+    "page": 297,
+    "duplicate_of": 68,
+    "question": 228,
+    "question_line": 8841,
+    "placed": true
+  },
+  {
+    "image": 83,
+    "page": 299,
+    "duplicate_of": 69,
+    "question": 231,
+    "question_line": 8882,
+    "placed": true
+  },
+  {
+    "image": 84,
+    "page": 29,
+    "duplicate_of": 59,
+    "question": 61,
+    "question_line": 922,
+    "placed": true
+  },
+  {
+    "image": 85,
+    "page": 300,
+    "duplicate_of": 72,
+    "question": 236,
+    "question_line": 8937,
+    "placed": true
+  },
+  {
+    "image": 86,
+    "page": 301,
+    "duplicate_of": 73,
+    "question": 236,
+    "question_line": 8937,
+    "placed": true
+  },
+  {
+    "image": 87,
+    "page": 301,
+    "duplicate_of": 74,
+    "question": 237,
+    "question_line": 8951,
+    "placed": true
+  },
+  {
+    "image": 88,
+    "page": 302,
+    "duplicate_of": 75,
+    "question": 239,
+    "question_line": 8972,
+    "placed": true
+  },
+  {
+    "image": 89,
+    "page": 306,
+    "duplicate_of": 68,
+    "question": 228,
+    "question_line": 8841,
+    "placed": true
+  },
+  {
+    "image": 94,
+    "page": 350,
+    "duplicate_of": 93,
+    "question": 441,
+    "question_line": 11282,
+    "placed": true
+  },
+  {
+    "image": 97,
+    "page": 352,
+    "duplicate_of": 72,
+    "question": 236,
+    "question_line": 8937,
+    "placed": true
+  },
+  {
+    "image": 98,
+    "page": 353,
+    "duplicate_of": 91,
+    "question": 438,
+    "question_line": 11248,
+    "placed": true
+  },
+  {
+    "image": 99,
+    "page": 356,
+    "duplicate_of": 96,
+    "question": 447,
+    "question_line": 11348,
+    "placed": true
+  },
+  {
+    "image": 100,
+    "page": 357,
+    "duplicate_of": 96,
+    "question": 447,
+    "question_line": 11348,
+    "placed": true
+  },
+  {
+    "image": 101,
+    "page": 357,
+    "duplicate_of": 96,
+    "question": 447,
+    "question_line": 11348,
+    "placed": true
+  },
+  {
+    "image": 103,
+    "page": 365,
+    "duplicate_of": 102,
+    "question": 484,
+    "question_line": 11787,
+    "placed": true
+  },
+  {
+    "image": 109,
+    "page": 378,
+    "duplicate_of": 106,
+    "question": 493,
+    "question_line": 11902,
+    "placed": true
+  },
+  {
+    "image": 110,
+    "page": 379,
+    "duplicate_of": 107,
+    "question": 497,
+    "question_line": 11944,
+    "placed": true
+  },
+  {
+    "image": 112,
+    "page": 381,
+    "duplicate_of": 104,
+    "question": 489,
+    "question_line": 11850,
+    "placed": true
+  },
+  {
+    "image": 113,
+    "page": 384,
+    "duplicate_of": 107,
+    "question": 497,
+    "question_line": 11944,
+    "placed": true
+  },
+  {
+    "image": 117,
+    "page": 395,
+    "duplicate_of": 115,
+    "question": 567,
+    "question_line": 12797,
+    "placed": true
+  },
+  {
+    "image": 120,
+    "page": 399,
+    "duplicate_of": 119,
+    "question": 585,
+    "question_line": 13027,
+    "placed": true
+  },
+  {
+    "image": 126,
+    "page": 403,
+    "duplicate_of": 125,
+    "question": 596,
+    "question_line": 13159,
+    "placed": true
+  },
+  {
+    "image": 127,
+    "page": 404,
+    "duplicate_of": 118,
+    "question": 581,
+    "question_line": 12978,
+    "placed": true
+  },
+  {
+    "image": 128,
+    "page": 404,
+    "duplicate_of": 119,
+    "question": 585,
+    "question_line": 13027,
+    "placed": true
+  },
+  {
+    "image": 129,
+    "page": 405,
+    "duplicate_of": 119,
+    "question": 585,
+    "question_line": 13027,
+    "placed": true
+  },
+  {
+    "image": 130,
+    "page": 405,
+    "duplicate_of": 128,
+    "question": 585,
+    "question_line": 13027,
+    "placed": true
+  },
+  {
+    "image": 131,
+    "page": 407,
+    "duplicate_of": 122,
+    "question": 589,
+    "question_line": 13077,
+    "placed": true
+  },
+  {
+    "image": 133,
+    "page": 413,
+    "duplicate_of": 60,
+    "question": 61,
+    "question_line": 922,
+    "placed": true
+  },
+  {
+    "image": 134,
+    "page": 414,
+    "duplicate_of": 124,
+    "question": 595,
+    "question_line": 13144,
+    "placed": true
+  },
+  {
+    "image": 135,
+    "page": 414,
+    "duplicate_of": 134,
+    "question": 595,
+    "question_line": 13144,
+    "placed": true
+  },
+  {
+    "image": 137,
+    "page": 416,
+    "duplicate_of": 122,
+    "question": 589,
+    "question_line": 13077,
+    "placed": true
+  },
+  {
+    "image": 138,
+    "page": 417,
+    "duplicate_of": 132,
+    "question": 615,
+    "question_line": 13397,
+    "placed": true
+  },
+  {
+    "image": 139,
+    "page": 418,
+    "duplicate_of": 132,
+    "question": 615,
+    "question_line": 13397,
+    "placed": true
+  },
+  {
+    "image": 140,
+    "page": 420,
+    "duplicate_of": 124,
+    "question": 595,
+    "question_line": 13144,
+    "placed": true
+  },
+  {
+    "image": 141,
+    "page": 421,
+    "duplicate_of": 134,
+    "question": 595,
+    "question_line": 13144,
+    "placed": true
+  },
+  {
+    "image": 142,
+    "page": 423,
+    "duplicate_of": 22,
+    "question": 125,
+    "question_line": 5562,
+    "placed": true
+  },
+  {
+    "image": 144,
+    "page": 424,
+    "duplicate_of": 143,
+    "question": 639,
+    "question_line": 13711,
+    "placed": true
+  },
+  {
+    "image": 145,
+    "page": 424,
+    "duplicate_of": 143,
+    "question": 639,
+    "question_line": 13711,
+    "placed": true
+  },
+  {
+    "image": 146,
+    "page": 425,
+    "duplicate_of": 143,
+    "question": 639,
+    "question_line": 13711,
+    "placed": true
+  },
+  {
+    "image": 149,
+    "page": 427,
+    "duplicate_of": 148,
+    "question": 646,
+    "question_line": 13797,
+    "placed": true
+  },
+  {
+    "image": 151,
+    "page": 429,
+    "duplicate_of": 150,
+    "question": 651,
+    "question_line": 13860,
+    "placed": true
+  },
+  {
+    "image": 154,
+    "page": 435,
+    "duplicate_of": 148,
+    "question": 646,
+    "question_line": 13797,
+    "placed": true
+  },
+  {
+    "image": 155,
+    "page": 436,
+    "duplicate_of": 148,
+    "question": 646,
+    "question_line": 13797,
+    "placed": true
+  },
+  {
+    "image": 156,
+    "page": 437,
+    "duplicate_of": 153,
+    "question": 654,
+    "question_line": 13892,
+    "placed": true
+  },
+  {
+    "image": 157,
+    "page": 438,
+    "duplicate_of": 153,
+    "question": 654,
+    "question_line": 13892,
+    "placed": true
+  },
+  {
+    "image": 161,
+    "page": 441,
+    "duplicate_of": 160,
+    "question": 674,
+    "question_line": 14170,
+    "placed": true
+  },
+  {
+    "image": 162,
+    "page": 441,
+    "duplicate_of": 160,
+    "question": 674,
+    "question_line": 14170,
+    "placed": true
+  },
+  {
+    "image": 163,
+    "page": 442,
+    "duplicate_of": 160,
+    "question": 674,
+    "question_line": 14170,
+    "placed": true
+  },
+  {
+    "image": 165,
+    "page": 5,
+    "duplicate_of": 35,
+    "question": 24,
+    "question_line": 6104,
+    "placed": true
+  },
+  {
+    "image": 166,
+    "page": 62,
+    "duplicate_of": 111,
+    "question": 35,
+    "question_line": 1532,
+    "placed": true
+  },
+  {
+    "image": 167,
+    "page": 65,
+    "duplicate_of": 39,
+    "question": 36,
+    "question_line": 6270,
+    "placed": true
+  },
+  {
+    "image": 170,
+    "page": 77,
+    "duplicate_of": 169,
+    "question": 7,
+    "question_line": 3299,
+    "placed": true
+  },
+  {
+    "image": 171,
+    "page": 90,
+    "duplicate_of": 147,
+    "question": 644,
+    "question_line": 13772,
+    "placed": true
+  },
+  {
+    "image": 172,
+    "page": 91,
+    "duplicate_of": 147,
+    "question": 644,
+    "question_line": 13772,
+    "placed": true
+  }
+]
